@@ -64,7 +64,7 @@
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://tiktok.com/@frediezra)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/message/255764182801)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/darkheart255)
-[![Email](https://img.shields.io/badge/Email-maurice%40gifted.co.ke-6e5cff?style=flat-square&logo=gmail&logoColor=white)](frediezra360@gmail.com)
+[![Email](https://img.shields.io/badge/Email-FrediEzra-6e5cff?style=flat-square&logo=gmail&logoColor=white)](frediezra360@gmail.com)
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ff4c6,100:6e5cff&height=120&section=footer&text=Nice%20to%20Meet%20You%20👋&fontSize=14&fontColor=d0ccff&fontAlignY=65" alt="footer"/>
